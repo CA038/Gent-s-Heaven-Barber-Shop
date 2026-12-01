@@ -1,1 +1,266 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gent’s Heaven | Barber Shop</title><link rel="stylesheet" href="styles.css"><script defer src="app.js"></script></head><body><main class="shell"><section class="hero" id="inicio"><header><a href="#inicio" aria-label="Inicio"><img src="assets/logo.png" alt="Gent’s Heaven"></a><button id="menu" aria-expanded="false">Menú</button><nav id="nav"><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#galeria">Galería</a></nav><a class="pill" href="#reservas">Reservar cita <b>↗</b></a></header><div class="hero-title"><h1>GENT’S HEAVEN</h1><p>B A R B E R &nbsp; S H O P</p></div><div class="hero-bottom"><div><h2>Tu estilo.<br>Tu mejor versión.</h2><p>El detalle hace la diferencia.</p></div><a class="pill" href="#galeria">Explorar cortes <b>↘</b></a><div class="hero-note">EL ARTE DEL CORTE<br><span>Tradición y estilo contemporáneo.</span></div></div></section><section class="panel"><section id="nosotros" class="about"><div class="copy"><small>01 / LA EXPERIENCIA</small><h2>Un buen corte.<br>Una gran diferencia.</h2><p>Un espacio para cuidar tu imagen, encontrar tu estilo y disfrutar el momento. Desde un acabado clásico hasta un cambio de look.</p><a class="outline" href="#reservas">Vive la experiencia ↗</a></div><div class="about-photo photo"><span>GENT’S HEAVEN<br><em>El oficio, en cada detalle.</em></span></div></section><section id="servicios" class="services"><div><small>02 / SERVICIOS</small><h2>Hecho a<br>tu medida.</h2></div><div class="service-grid"><button data-service="Corte clásico"><span>01</span><strong>Corte clásico</strong><p>Estilo atemporal.</p><i>↗</i></button><button data-service="Fade"><span>02</span><strong>Fade</strong><p>Degradado preciso.</p><i>↗</i></button><button data-service="Barba"><span>03</span><strong>Barba</strong><p>Definición y acabado.</p><i>↗</i></button><button data-service="Corte y barba"><span>04</span><strong>Corte y barba</strong><p>Una imagen completa.</p><i>↗</i></button></div></section><section id="galeria" class="gallery-section"><div class="section-head"><div><small>03 / INSPIRACIÓN</small><h2>Encuentra tu estilo.</h2></div><div class="filters"><button data-filter="all" class="active">Todos</button><button data-filter="fade">Fade</button><button data-filter="clasico">Clásicos</button><button data-filter="barba">Barba</button></div></div><div class="gallery"><figure data-category="fade"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Referencia de barbería"><figcaption>01 / Fade</figcaption></figure><figure data-category="clasico"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Referencia de corte"><figcaption>02 / Clásico</figcaption></figure><figure data-category="barba"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85" alt="Referencia de barbería"><figcaption>03 / Barba</figcaption></figure></div><small>Fotografías de referencia</small></section><section id="reservas" class="booking"><div class="booking-copy"><small>04 / RESERVACIONES</small><h2>Tu próxima cita<br>empieza aquí.</h2><p>Elige el servicio y tu horario preferido. La barbería deberá confirmar tu cita.</p></div><form id="booking"><label>Servicio<select id="service" required><option value="">Seleccionar</option><option>Corte clásico</option><option>Fade</option><option>Barba</option><option>Corte y barba</option></select></label><div class="pair"><label>Fecha<input id="date" type="date" required></label><label>Hora<input id="time" type="time" required></label></div><div class="pair"><label>Nombre<input id="name" required autocomplete="name"></label><label>Teléfono<input id="phone" type="tel" required autocomplete="tel"></label></div><button class="pill" type="submit">Preparar solicitud <b>↗</b></button><p id="status" role="status"></p><textarea id="summary" hidden readonly aria-label="Solicitud"></textarea><button type="button" id="copy" hidden>Copiar solicitud</button></form></section><footer><img src="assets/logo.png" alt="Gent’s Heaven"><span>Gent’s Heaven Barber Shop</span><a href="#inicio">Volver arriba ↑</a></footer></section></main></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Gent's Heaven Barber Shop · Barbería en San Pedro Sula</title>
+  <meta name="description" content="Tu look perfecto, nuestra pasión. Agenda por WhatsApp y gana cortes gratis con tu tarjeta de puntos digital.">
+  <meta name="theme-color" content="#161312">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="hdr">
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <img src="assets/logo.png" alt="Gent's Heaven Barber Shop" width="42" height="42">
+        <strong class="disp">Gent's Heaven Barber Shop</strong>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#cortes">Cortes</a>
+        <a href="#tarjeta">Tarjeta</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <div class="hdr-actions">
+        <a class="btn sm" href="#tarjeta">Mi tarjeta</a>
+        <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Barbería para caballeros · San Pedro Sula, Honduras</p>
+          <h1>Tu look perfecto,<br><span>nuestra pasión.</span></h1>
+          <p class="mu hero-lead">La referencia en barbería para caballeros en la ciudad. Tu imagen es nuestra prioridad: queremos que salgas renovado, elegante y confiado.</p>
+          <div class="hero-cta">
+            <a class="btn wa" href="https://wa.me/50496414007?text=Hola%20Gent%27s%20Heaven%20Barber%20Shop%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+              Agendar por WhatsApp
+            </a>
+            <a class="btn o" href="#tarjeta">Gana cortes gratis</a>
+          </div>
+          <p class="sm mu hero-loc">📍 Barrio Guamilito, 3 calle, 8 y 9 avenida, Edificio María Antonia</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=85" alt="Barbero realizando un corte de precisión en Gent's Heaven Barber Shop">
+            <div class="hero-photo-caption">
+              <span class="eyebrow">Experiencia VIP</span>
+              <strong>Tradición &amp; estilo contemporáneo</strong>
+            </div>
+          </div>
+          <img class="logo-badge" src="assets/logo.png" alt="Logotipo de Gent's Heaven Barber Shop" width="112" height="112">
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="wrap">
+        <p class="eyebrow">Servicios</p>
+        <h2 class="sec-t">Lo que hacemos</h2>
+        <div class="grid g2 svc-grid">
+          <article class="card svc-card">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Corte de cabello clásico para caballero">
+            </div>
+            <div class="svc-body">
+              <span class="svc-tag">✂ 01</span>
+              <h3>Cortes de cabello</h3>
+              <p class="mu sm">Cortes clásicos y modernos adaptados a tu rostro y estilo personal.</p>
+            </div>
+          </article>
+
+          <article class="card svc-card">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=85" alt="Afeitado clásico con navaja y toalla caliente">
+            </div>
+            <div class="svc-body">
+              <span class="svc-tag">✂ 02</span>
+              <h3>Afeitado clásico</h3>
+              <p class="mu sm">Ritual tradicional con toalla caliente, navaja de precisión y cuidado facial.</p>
+            </div>
+          </article>
+
+          <article class="card svc-card">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=85" alt="Arreglo y perfilado de barba">
+            </div>
+            <div class="svc-body">
+              <span class="svc-tag">✂ 03</span>
+              <h3>Arreglo de barba</h3>
+              <p class="mu sm">Perfilado limpio, hidratación y acabado impecable para tu barba.</p>
+            </div>
+          </article>
+
+          <article class="card svc-card">
+            <div class="svc-img">
+              <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Diseño y degradado fade">
+            </div>
+            <div class="svc-body">
+              <span class="svc-tag">✂ 04</span>
+              <h3>Diseños y degradados</h3>
+              <p class="mu sm">Fades limpios, transiciones suaves y detalles definidos al milímetro.</p>
+            </div>
+          </article>
+        </div>
+        <p class="sm mu" style="margin-top:16px">Pregunta por precios y disponibilidad por WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="gallery-sec" id="cortes">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Cortes</p>
+            <h2 class="sec-t">Encuentra tu estilo</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar cortes">
+            <button type="button" data-filter="all" class="active" aria-pressed="true">Todos</button>
+            <button type="button" data-filter="fade" aria-pressed="false">Fade</button>
+            <button type="button" data-filter="clasico" aria-pressed="false">Clásicos</button>
+            <button type="button" data-filter="barba" aria-pressed="false">Barba</button>
+          </div>
+        </div>
+
+        <div class="grid g3 gallery-grid">
+          <figure class="photo-card" data-category="fade">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Corte fade con degradado limpio">
+            <figcaption><span>01 / Fade</span><strong>Degradado de precisión</strong></figcaption>
+          </figure>
+          <figure class="photo-card" data-category="clasico">
+            <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85" alt="Corte clásico con tijera">
+            <figcaption><span>02 / Clásico</span><strong>Elegancia atemporal</strong></figcaption>
+          </figure>
+          <figure class="photo-card" data-category="barba">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85" alt="Perfilado de barba y bigote">
+            <figcaption><span>03 / Barba</span><strong>Definición y acabado</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="tarjeta">
+      <div class="wrap grid g2" style="gap:40px;align-items:start">
+        <div>
+          <p class="eyebrow">Tarjeta de puntos digital</p>
+          <h2 class="sec-t">Cada corte te acerca a uno gratis</h2>
+          <p class="mu">Sin apps y sin tarjetas de cartón que se pierden. Tu tarjeta vive en tu celular.</p>
+
+          <div class="grid" style="margin-top:22px">
+            <div class="card step">
+              <div class="n">1</div>
+              <h3 style="font-size:22px;margin-top:8px">Crea tu tarjeta gratis</h3>
+              <p class="mu sm" style="margin:6px 0 0">Solo tu nombre y tu WhatsApp. Toma 20 segundos.</p>
+            </div>
+            <div class="card step">
+              <div class="n">2</div>
+              <h3 style="font-size:22px;margin-top:8px">Muestra tu código en cada visita</h3>
+              <p class="mu sm" style="margin:6px 0 0">El barbero lo registra y sumas <b style="color:var(--g)">10 puntos</b>.</p>
+            </div>
+            <div class="card step">
+              <div class="n">3</div>
+              <h3 style="font-size:22px;margin-top:8px">Trae a tus amigos</h3>
+              <p class="mu sm" style="margin:6px 0 0">Ganas <b style="color:var(--g)">100 puntos</b> por cada amigo que venga, y él recibe <b style="color:var(--g)">50</b> de bienvenida.</p>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:14px">
+            <p class="eyebrow" style="margin:0 0 6px">Premios</p>
+            <div class="rw"><span>Arreglo de barba</span><strong>250 pts</strong></div>
+            <div class="rw"><span>Corte gratis</span><strong>500 pts</strong></div>
+            <div class="rw"><span>Corte + barba VIP</span><strong>800 pts</strong></div>
+            <p class="xs mu" style="margin:10px 0 0">🎂 En tu cumpleaños te regalamos 200 puntos.</p>
+          </div>
+        </div>
+
+        <div class="card" style="padding:26px" id="regbox">
+          <div id="mine" style="display:none"></div>
+          <form id="reg" novalidate>
+            <h3 style="font-size:28px">Crea tu tarjeta</h3>
+            <label for="n">Tu nombre</label>
+            <input id="n" autocomplete="name" maxlength="60" placeholder="Ej. Carlos Reyes" required>
+
+            <label for="ph">WhatsApp</label>
+            <div style="display:flex;gap:8px">
+              <select id="cc" aria-label="Código de país" style="width:118px">
+                <option value="504">🇭🇳 +504</option>
+                <option value="502">🇬🇹 +502</option>
+                <option value="503">🇸🇻 +503</option>
+                <option value="505">🇳🇮 +505</option>
+                <option value="1">🇺🇸 +1</option>
+                <option value="52">🇲🇽 +52</option>
+              </select>
+              <input id="ph" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="9641 4007" required>
+            </div>
+
+            <label for="bd">Cumpleaños <span style="font-weight:400">(opcional, para tu regalo)</span></label>
+            <input id="bd" type="date">
+
+            <button class="btn full" style="margin-top:20px" id="go" type="submit">Crear mi tarjeta gratis</button>
+            <p class="msg" id="m" role="alert"></p>
+            <p class="xs mu c" style="margin:6px 0 0">Usamos tu WhatsApp solo para tu tarjeta. Nada de spam.<br>¿Ya tienes tarjeta? Escribe el mismo número y la recuperas.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="ubicacion">
+      <div class="wrap grid g2" style="gap:24px">
+        <div class="card">
+          <p class="eyebrow">Horario</p>
+          <h2 class="sec-t" style="font-size:30px">Te esperamos</h2>
+          <p style="margin:8px 0">Lunes a sábado · 9:00 a. m. – 7:00 p. m.</p>
+          <p style="margin:8px 0">Domingo · 9:00 a. m. – 5:00 p. m.</p>
+          <div class="loc-photo">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=85" alt="Interior acogedor de barbería para caballeros">
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="eyebrow">Ubicación</p>
+          <h2 class="sec-t" style="font-size:30px">Cómo llegar</h2>
+          <p style="margin:8px 0">Barrio Guamilito, 3 calle, 8 y 9 avenida, Edificio María Antonia<br><span class="mu">San Pedro Sula, Honduras</span></p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+            <a class="btn sm" href="https://www.google.com/maps/search/?api=1&amp;query=Barrio%20Guamilito%2C%203%20calle%2C%208%20y%209%20avenida%2C%20Edificio%20Mar%C3%ADa%20Antonia%2C%20San%20Pedro%20Sula%2C%20Honduras" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            <a class="btn sm o" href="tel:+50494757993">Llamar +504 9475-7993</a>
+          </div>
+          <div class="loc-photo">
+            <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=900&q=85" alt="Estación de barbería lista para atenderte">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-wrap">
+      <div style="display:flex;gap:12px;align-items:center">
+        <img src="assets/logo.png" alt="Gent's Heaven Barber Shop" width="40" height="40" style="border-radius:50%">
+        <span class="sm">Gent's Heaven Barber Shop</span>
+      </div>
+      <div style="display:flex;gap:16px" class="sm">
+        <a href="https://www.instagram.com/gentsheavenbarbershophn/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/50496414007?text=Hola%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">WhatsApp +504 9641-4007</a>
+      </div>
+      <p class="xs mu" style="width:100%;margin:6px 0 0">Gent's Heaven Barber Shop · San Pedro Sula, Honduras.</p>
+    </div>
+  </footer>
+
+  <a class="float" href="https://wa.me/50496414007?text=Hola%20Gent%27s%20Heaven%20Barber%20Shop%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
