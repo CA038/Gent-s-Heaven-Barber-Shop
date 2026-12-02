@@ -1,7 +1,12 @@
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 
-const API_BASE = window.GH_API_URL || 'http://localhost:3001/api';
+const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
+const API_BASE =
+  window.GH_API_URL ||
+  (isLocal
+    ? 'http://localhost:3001/api'
+    : 'https://gent-s-heaven-barber-shop.onrender.com/api');
 const STORAGE_CODE_KEY = 'gh_code';
 
 const escapeHtml = (value) =>
